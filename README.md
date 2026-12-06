@@ -8,3 +8,5 @@ Python is included because it is useful for scripting; and doctl is included bec
 
 * [This image on the Docker hub](http://hub.docker.com/r/dcycle/jenkins)
 * [This image on GitHub](https://github.com/dcycle/docker-jenkins)
+
+This is a random string to trigger rebuilding: D3719779-9F3C-4850-AE35-FC67E39B4C5B
